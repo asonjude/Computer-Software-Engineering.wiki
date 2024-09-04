@@ -1,3 +1,8 @@
+
+![Picture1](https://github.com/user-attachments/assets/b181a372-88a6-4c7b-98c2-b6de5da356f2)
+
+
+
 Welcome to the Computer-Software-Engineering wiki!
 
 Understanding Computer Software Engineering: A Comprehensive Overview
