@@ -3,7 +3,7 @@
 
 
 
-Welcome to the Computer-Software-Engineering wiki!
+Welcome to the Computer-Software-Engineering wiki! My name is Jude Kisang Asongwe. I will be updating you with Articles and publications focused on Computer Software Engineering.
 
 Understanding Computer Software Engineering: A Comprehensive Overview
 
