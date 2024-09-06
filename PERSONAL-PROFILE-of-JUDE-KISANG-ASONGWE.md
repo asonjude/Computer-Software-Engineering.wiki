@@ -8,10 +8,10 @@ Web: [www.judekisangasongwe3.wordpress.com](http://www.judekisangasongwe3.wordpr
 Whatsapp:
 LinkedIn:
 
-PROFESSIONAL PROFILE
+**PROFESSIONAL PROFILE**
 I am Jude Kisang Asongwe,
  a dedicated professional with extensive experience at the nexus of Computer Science, Technology, Business, and Management. My career spans over a decade, during which I have made significant contributions to academia, e-learning management, and research, particularly in integrating technology into education to reach thousands of students globally. 
-Key Statistics in Numbers
+**Key Statistics in Numbers**
 	4 master’s Degrees
 	10 Professional Certificates in Computer Science, Web Development, Data Science & Artificial Intelligence
 	10 credentials, badges & Certificates received from International Business Machine (IBM)
@@ -34,28 +34,28 @@ Key Statistics in Numbers
 
 
 
-Academic Background and Certifications:
+**Academic Background and Certifications:**
 
 I have an MSc in engineering management, MSc in Development Management, master’s in strategic management and leadership in practice, an MBA in Human Resource Management and Development, Bachelor’s Honours Degree from esteemed institutions like Aston University. My qualifications are further complemented by Diploma certifications in Data Science, AI, and Web Development from platforms such as IBM and Coursera, Google, Microsoft, Vanderbilt University in association with coursera. 
-Professional Experience, Leadership, Achievements, Accomplishments, and Impact:
+**Professional Experience, Leadership, Achievements, Accomplishments, and Impact:**
 My over 10 years of experience as an E-learning Manager, Senior Lecturer, and School Governor illustrate my leadership trajectory. I have been instrumental in shaping educational policies, enhancing learning platforms, and mentoring future leaders. My expertise in managing Virtual Learning Environments (VLEs) and designing e-learning programs aligns with the Global Talent criteria.
 Research, Publications, Innovation, Achievements, Accomplishments and Impact:
 I have published over 50 journal articles and have 20 manuscripts in development, establishing myself as a thought leader in educational technology, AI, and data science. My ongoing projects, like the AI-driven adaptive learning platform and blockchain-based credential verification system, demonstrate my innovative spirit and commitment to advancing the education sector.
-Patents, Awards, Recognition and Impact:
+**Patents, Awards, Recognition and Impact:**
 I am actively working on several patents, showcasing my ability to translate research into practical applications. Awards such as the Postgraduate Mentorship Award from Aston University reflect my influence and contributions to educational technology. My recognition by IBM, Coursera, and the Chartered Management Institute further validates my impact in the field.
-Entrepreneurship, Consultancy and the Impact:
+**Entrepreneurship, Consultancy and the Impact:**
 As the founder of Asongwe Technology Consulting, I provide cutting-edge IT consultancy services and have launched start-ups that contribute to tech-based education initiatives. This entrepreneurial spirit is a crucial component of the Global Talent Visa criteria.
-International Influence and Professional Development:
+**International Influence and Professional Development:**
 My influence extends internationally, with credentials from IBM, Coursera, and participation in global conferences. I have pursued over 200 Continuing Professional Development courses, demonstrating my dedication to lifelong learning.
-Proposed Technological Innovations and Impact:
+**Proposed Technological Innovations and Impact:**
 In the next five years, I plan to develop several projects, including an AI-driven adaptive learning platform, a blockchain-based credential verification system, and a VR-enhanced learning environment. These initiatives aim to revolutionize education, improve student outcomes, and enhance the learning experience through technology.
-Research and Innovation Projects and Impact: 
+**Research and Innovation Projects and Impact:** 
 I have demonstrated an innovative spirit through your ongoing and proposed projects, which are designed to address critical challenges in education. Examples include the AI-driven adaptive learning platform and blockchain-based credential verification system, both of which have the potential to revolutionize education technology and enhance the integrity of educational credentials worldwide. Such forward-thinking projects show my commitment to advancing the sector, a key criterion for the visa.
 
-Patents, Inventions and Impact: 
+**Patents, Inventions and Impact: **
 My work on several patent applications further positions you as a unique candidate. These inventions highlight my ability to not only engage in theoretical research but to translate this into practical applications that will have a tangible impact on the tech and education sectors.
 
-Awards, Recognition and Impact: 
+**Awards, Recognition and Impact: **
 Multiple awards, such as the Postgraduate Mentorship Award, showcase my ability to lead and innovate within educational technology. Recognition by institutions like IBM, Coursera, and the Chartered Management Institute, further validates my influence and contribution to the field. Below are important links to IBM Awards.
 [www.credly.com/badges/995220c4-7031-41ba-a754-b3f586d36a9d](http://www.credly.com/badges/995220c4-7031-41ba-a754-b3f586d36a9d)
 [www.credly.com/badges/7665f814-f7ca-483f-a0ce-e4307d67664e](http://www.credly.com/badges/7665f814-f7ca-483f-a0ce-e4307d67664e)
@@ -67,24 +67,24 @@ Multiple awards, such as the Postgraduate Mentorship Award, showcase my ability 
 [www.credly.com/badges/91171915-8ed8-4c48-84c4-5f843188adbc](http://www.credly.com/badges/91171915-8ed8-4c48-84c4-5f843188adbc)
 [www.credly.com/badges/5acc8944-8208-484b-b936-3be1551f4ac8](http://www.credly.com/badges/5acc8944-8208-484b-b936-3be1551f4ac8)
 
-Multidisciplinary Expertise: 
+**Multidisciplinary Expertise: **
 I possess certifications across multiple areas such as AI, cybersecurity, data analytics, machine learning, and software engineering. This multidisciplinary expertise is essential for tackling complex global challenges and demonstrates my versatility and adaptability—a highly valuable trait for Global Talent Endorsement.
 
-International Impact: 
+**International Impact: **
 My professional influence extends beyond the UK. With credentials from IBM, Coursera, and international universities, and participation in global conferences, I have established myself as a key player in the international digital and educational technology landscape.
 
-Digital Consultancy and Entrepreneurship: 
+**Digital Consultancy and Entrepreneurship: **
 As the founder of Asongwe Technology Consulting, I have also demonstrated entrepreneurial leadership. By providing groundbreaking IT consultancy services and launching start-ups, i have directly contributed to the growth and development of tech-based education initiatives. This entrepreneurial spirit is a crucial component of the Global Talent Visa, which looks for candidates who are not only innovators but also business leaders capable of growing industries.
 
-Recognition in E-learning: 
+**Recognition in E-learning:** 
 As an E-learning Manager at NuStart, i designed and implemented ten new e-learning programs that significantly improved engagement and user satisfaction. This expertise in digital learning directly aligns with the endorsement criteria, which emphasize contributions to digital technologies that drive educational advancements.
 
-Continuing Professional Development: 
+**Continuing Professional Development: **
 With over 200 CPD certificates from world-leading institutions like IBM, Google, and Udemy, I have consistently demonstrated a commitment to lifelong learning. This shows that I am constantly expanding my skill set and staying ahead of emerging trends in technology.
 Global Network and Professional Affiliations: 
 My affiliations with IBM, Chartered Management Institute, and several universities show that I am well-connected within the global tech community, positioning me as a thought leader who can leverage these networks to drive future innovations.
 
-Research and Development Focus: 
+**Research and Development Focus: **
 My dedication to research and future technologies, such as AI, machine learning, blockchain, and IoT, aligns with the criteria for Global Talent Visa applicants to demonstrate contributions in advancing fields of technology.
 
 The combination of my multidisciplinary education, extensive leadership experience, innovative projects, international recognition, and deep academic and practical contributions in educational technology and beyond sets me apart as a unique and highly qualified candidate for the Global Talent Visa. My work has had a demonstrable impact on digital learning platforms, the academic community, and the broader technology sector. This makes me an exceptional candidate compared to others who may not have the same depth and breadth of influence in both academic and practical settings.
@@ -137,7 +137,7 @@ Proposed Technological Innovation Projects and Research for the Next 5 Years
 - Project Description: The creation of an AI-driven mental health support system tailored for students. This system will provide real-time mental health assessments, resources, and support, helping students manage stress, anxiety, and other mental health challenges.
 - Impact and Significance: This innovation will address the growing mental health crisis among students, providing timely and effective support to those in need. It will contribute to improved student well-being, reduced mental health-related dropouts, and a healthier academic environment. The measurable impact includes improved mental health outcomes, reduced dropout rates due to mental health issues, and increased overall student satisfaction and success.
 
-Significance and Contribution
+**Significance and Contribution**
 
 Each of these technological innovations is designed to address critical challenges in education and the tech industry, from personalized learning to credential verification and mental health support. The impact of these projects will be far-reaching, improving educational outcomes, increasing access and inclusivity, enhancing the efficiency of educational institutions, and fostering global collaboration.
 
