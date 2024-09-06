@@ -9,7 +9,8 @@ Whatsapp:
 LinkedIn:
 
 PROFESSIONAL PROFILE
-I am Jude Kisang Asongwe, a dedicated professional with extensive experience at the nexus of Computer Science, Technology, Business, and Management. My career spans over a decade, during which I have made significant contributions to academia, e-learning management, and research, particularly in integrating technology into education to reach thousands of students globally. 
+I am Jude Kisang Asongwe,
+ a dedicated professional with extensive experience at the nexus of Computer Science, Technology, Business, and Management. My career spans over a decade, during which I have made significant contributions to academia, e-learning management, and research, particularly in integrating technology into education to reach thousands of students globally. 
 Key Statistics in Numbers
 	4 master’s Degrees
 	10 Professional Certificates in Computer Science, Web Development, Data Science & Artificial Intelligence
@@ -34,6 +35,7 @@ Key Statistics in Numbers
 
 
 Academic Background and Certifications:
+
 I have an MSc in engineering management, MSc in Development Management, master’s in strategic management and leadership in practice, an MBA in Human Resource Management and Development, Bachelor’s Honours Degree from esteemed institutions like Aston University. My qualifications are further complemented by Diploma certifications in Data Science, AI, and Web Development from platforms such as IBM and Coursera, Google, Microsoft, Vanderbilt University in association with coursera. 
 Professional Experience, Leadership, Achievements, Accomplishments, and Impact:
 My over 10 years of experience as an E-learning Manager, Senior Lecturer, and School Governor illustrate my leadership trajectory. I have been instrumental in shaping educational policies, enhancing learning platforms, and mentoring future leaders. My expertise in managing Virtual Learning Environments (VLEs) and designing e-learning programs aligns with the Global Talent criteria.
