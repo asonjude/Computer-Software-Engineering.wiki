@@ -265,6 +265,66 @@ Project Scope – Over 200 impactful and significant projects carried out betwee
 Project Objectives, Impact, Significance, Contributions – Indicate link to personal webpage
 Project Grade – 93 on 100 Average Score
 
+1)	New Product development process of Light Bulb 
+2)	Agile Project: Product Prototype Touchpoint Analysis in Micro- https://www.coursera.org/account/accomplishments/verify/912N25YX5F0T
+3)	Command Line Interface with Golang from InfoSys- https://www.coursera.org/account/accomplishments/verify/0H41M5VZH4II
+
+4)	Lean and Agile Manufacturing
+5)	Create Python Programme from UST- 
+6)	Create Charts and Dashboards Using Microsoft Excel- https://www.coursera.org/account/accomplishments/verify/N2WJVGGOA21H
+
+7)	Information Technology for Business
+8)	Created my first python programme
+9)	Created Charts and dashboards using Microsoft excel
+10)	Developed a company website using Wix - https://www.coursera.org/account/accomplishments/verify/KA8PRVBQCNSA
+
+11)	Creating URL for the GibHub including notebooks and python files
+12)	Creating Customer Service Surveys Using Microsoft Forms- https://www.coursera.org/account/accomplishments/verify/VU2R0Q84LUS9
+
+13)	Created Customer Service Survey in Microsoft forms
+14)	Carried out data analysis using Microsoft excel
+15)	Creating Interactive Map with Folium
+16)	EDA with SQL, Visualisation
+17)	EDA with interactive visual analytics methodology
+18)	Analysed data using Microsoft excel
+19)	Creating an architectural diagram
+20)	Using IDE to create and run a simple python application.
+21)	Data Analysis using Microsoft excel- https://www.coursera.org/account/accomplishments/verify/BD73HUYZOQ91
+
+22)	Technology in Disaster Risk Management and Reduction
+23)	The use of Technology in guaranteeing food security and sustainability
+24)	Designing of a Business Plan
+25)	Business Analysis and Process Management- 
+26)	Created financial statements using Microsoft excel
+27)	Created my first python programme from UST
+28)	Creating charts and dashboards using Microsoft excel
+29)	The Design of a Training and Development programme with the help of Information technology
+30)	Project on recruitment and selection practices in the construction industry of Mezam Division of Cameroon
+31)	Automated Monthly Report Creation with Power Automate
+32)	Created Agile Project: Product Prototype Touchpoint Analysis in Miro
+33)	Building a website using word press
+34)	Created a Visual Tasks Guide with Microsoft powerpoint
+35)	Investment Risk Management
+36)	Google project management
+37)	Project on Recruitment and Selection and organisational peformance
+38)	Customer Engagement in an Engineering Enterprise
+39)	Creating a project management tracker using Microsoft excel
+40)	Introduction to Microsoft excel
+41)	Using basic formulas and function in Microsoft excel
+42)	Human Resource Management
+43)	Agile project management
+44)	Getting started with Gira
+45)	Strategic Management and Finance – Internal Rate of Return and Business Investment Decision Making
+46)	Langchain chat with your data
+47)	Building business brand using Canva
+48)	Creating a business marketing brand kit using canva
+49)	Build Automated landing page using AI from wix ADI
+50)	Created a simple Gantt Chart using Microsoft Excel
+51)	Discounted cashflow modelling
+52)	Developed a Company website using Wix
+53)	Create promotional video using canva
+54)	Organic marketing: facebook groups for small businesses
+
 
 
 APPENDIX B
