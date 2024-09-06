@@ -184,3 +184,83 @@ https://www.udemy.com/certificate/UC-ad81a01e-4a63-4ac0-9aba-5b2ecbdb6ce1/?utm_c
 https://www.udemy.com/certificate/UC-8bc53987-cbc4-4ba2-9b84-31dba82489ba/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
 SEO Training
 
+https://www.udemy.com/certificate/UC-c46020cd-4c60-410b-a28c-52431d986ad1/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-a0879589-09a8-40b5-9fb3-8d95751416ef/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Wordpress for Beginners
+https://www.udemy.com/certificate/UC-6559552e-c86e-4db1-b612-22f9ceb2cf19/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-e3ec95ee-9ece-4af7-87c8-fa0f9b335061/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Wordpress Developer Course
+https://www.udemy.com/certificate/UC-5c46851c-687f-44e9-a492-f791b5751966/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+HTML and CSS Masterclass
+https://www.udemy.com/certificate/UC-c3c71d55-ca85-4aea-9564-b6606b92f55b/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Adobe HTML Fundamentals
+https://www.udemy.com/certificate/UC-49bd73c2-8858-4839-b03c-8f7a39520b3e/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Introduction to HTML Web Development
+https://www.udemy.com/certificate/UC-6f3b3965-a8b3-47a1-91a5-fce994667ee6/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Complete Guide to HTML
+https://www.udemy.com/certificate/UC-d75cb325-7654-49f4-9579-ac75ee02d71e/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Beginners Guide to HTML
+https://www.udemy.com/certificate/UC-7e7d23d7-4ad2-4bf1-bb33-81ee8bd02b88/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Modern Web Design
+https://www.udemy.com/certificate/UC-74b5becf-7928-44d7-b4bc-9a1fa49cd666/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Beginners Web Design Course
+https://www.udemy.com/certificate/UC-33ea997d-4be0-4fb6-94fe-10d65d82650f/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Beginners Guide to Java Script
+https://www.udemy.com/certificate/UC-3c035495-f609-4160-814f-ceb00d89bde2/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Introduction to Website Development Technologies
+https://www.udemy.com/certificate/UC-9e40c8c3-c54f-47d2-ac2c-8fae1d7f102c/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Building Website from scratch with HTML and CSS
+https://www.udemy.com/certificate/UC-d61a8468-83ee-43bb-822d-525a919159c0/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-89ea2452-ddc8-4939-8170-bd7df776e936/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Building and Launching Websites 
+https://www.udemy.com/certificate/UC-4b05f632-659d-41f4-a577-73d85a92eead/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Computer Programming
+https://www.udemy.com/certificate/UC-8c0b679c-b2c2-4f6d-8feb-46579402468b/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Flutter Development Boot camp
+https://www.udemy.com/certificate/UC-1fc15b91-1292-44b1-a607-f3cdbc8fe441/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Building Augmented Reality Apps
+https://www.udemy.com/certificate/UC-2041d243-5f4e-48e4-a6a9-105b5df7cff0/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+IOS Development
+https://www.udemy.com/certificate/UC-5082c57a-4b38-4345-a5b2-caaf7547bd5b/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-66a0df04-bbef-4b49-ba65-111ebe971a96/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-0f6b0aeb-2978-4bde-ad34-7f752970e3bd/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Web Projects with HTML, CSS and JavaScript
+https://www.udemy.com/certificate/UC-c414c3c4-3b0d-4bb0-a679-60e66223c10c/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Working with Reach and Go (Goland)
+https://www.udemy.com/certificate/UC-2b892910-7b34-46f7-860f-828c42ed5941/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Modern Javascript Bootcamp Course
+https://www.udemy.com/certificate/UC-ccc23c43-413a-4da4-9a43-0b48905c1836/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+HTML, CSS and JavaScript Projects
+https://www.udemy.com/certificate/UC-bd0171da-5d75-43bc-b384-4920bad6c717/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Complete JavaScript Course
+https://www.udemy.com/certificate/UC-007e20a8-2540-4856-9530-a0e68e1fdcf3/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Introduction to Web Development
+https://www.udemy.com/certificate/UC-77aa54c0-4cc0-4e56-8376-da9fd882b514/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Advanced Web Developer Boot Camp
+https://www.udemy.com/certificate/UC-d92d55b1-8139-47db-961e-9e7bc3ab6655/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Figma HTML, CSS JAVASCRIPT  in Web Design UI UX Design
+https://www.udemy.com/certificate/UC-280de159-0a04-42fb-bcdb-8bf3bd9ab50e/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+100 Days of Code- 2024Web Development BootCamp
+https://www.udemy.com/certificate/UC-99ff3c54-cd3e-4d59-87e1-15fd70c14edd/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Complete Web Development Course
+https://www.udemy.com/certificate/UC-5c852c44-58f1-467e-80c3-570da81c8bfa/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Complete Fullstack Web Developer Course
+https://www.udemy.com/certificate/UC-01b6a5c8-be0a-429e-8207-aa3a8170381b/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Ultimate Web Designer and Web Developer Course
+https://www.udemy.com/certificate/UC-7deb1c12-8aed-476e-b4f2-8f140a08068c/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Internet and Web Development Fundamentals
+https://www.udemy.com/certificate/UC-65f7ec17-2cdf-4496-a28b-b9816645141e/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+The Web Developer Boot Camp 2024
+https://www.udemy.com/certificate/UC-d7140be2-e85c-466f-b9cb-b9fa8cdae2a0/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Android Java Script Master Class – Becoming an  App Developer
+https://www.udemy.com/certificate/UC-b0ab4616-feb6-44b6-aa34-ee724f50e243/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Build IOS, ANDROID and WEB APPS with IONIC and Angular
+https://www.udemy.com/certificate/UC-4b69ca68-7ef9-4055-95ff-d0eec420cc53/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Android Material Design
+https://www.udemy.com/certificate/UC-61328dd0-84fa-4108-ae22-0a8237d1b605/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+A total of 50 and more projects have been completed with institutions such as Coursera, Microsoft, IBM, Google, John Hopkins University, and many more institutions.
+I  have carried out projects in the following areas:
+Project Area – Computer Science, Artificial Intelligence, Machine Learning, Data Science, Information Technology, Business & Management.
+Project Scope – Over 200 impactful and significant projects carried out between 2015 and 2024
+Project Objectives, Impact, Significance, Contributions – Indicate link to personal webpage
+Project Grade – 93 on 100 Average Score
