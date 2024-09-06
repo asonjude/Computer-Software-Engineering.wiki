@@ -160,3 +160,27 @@ Looking ahead, I am focused on advancing my research and publication efforts in 
 ENDORSEMENT JUSTIFICATION
 My extensive expertise in educational technology, proven leadership and innovation, recognized contributions, and significant impact on the digital technology sector make me a strong candidate for the UK Global Talent Visa. My skills and achievements align closely with the expectations set by Tech Nation, positioning me as a leader in my field with the potential to make further impactful contributions to the UK's digital technology landscape.
 With my multidisciplinary education, extensive leadership experience, innovative projects, and international recognition, I am a unique and highly qualified candidate for the Global Talent Visa. I am committed to advancing educational technology and look forward to contributing to the UK's digital technology landscape.
+
+
+APPENDIX A
+IMPORTANT LINKS to Continuing Professional Development Courses Completed
+The Next.Js 13 Bootcamp- The Complete Developer Guide
+https://www.udemy.com/certificate/UC-8faeadd7-cb4a-4f1f-834b-839643edf8bb/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Full Stack Web Development
+https://www.udemy.com/certificate/UC-64004c60-e6e9-4716-9e36-4eb89016f595/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Full Stack Web Development
+https://www.udemy.com/certificate/UC-acec883a-5866-4817-8ab5-c36b7d1db0b9/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Java Script Training
+https://www.udemy.com/certificate/UC-8525406c-8d39-4990-9739-0294f72ccb8a/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+ Modern Java Script Complete Guide
+https://www.udemy.com/certificate/UC-1a1c6a43-92e3-4565-b734-84b5cc04b101/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Modern HTML and CSS
+https://www.udemy.com/certificate/UC-6ce21593-f61d-426d-9d80-2cbd137695fb/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Website Security
+https://www.udemy.com/certificate/UC-53d164a7-3dfb-4869-a16a-b832962b14cd/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+Wordpress Development Course
+https://www.udemy.com/certificate/UC-9459cfe3-dda4-4c1f-ab0c-453c7a996b2d/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-ad81a01e-4a63-4ac0-9aba-5b2ecbdb6ce1/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+https://www.udemy.com/certificate/UC-8bc53987-cbc4-4ba2-9b84-31dba82489ba/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com
+SEO Training
+
