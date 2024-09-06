@@ -325,6 +325,20 @@ Project Grade – 93 on 100 Average Score
 53)	Create promotional video using canva
 54)	Organic marketing: facebook groups for small businesses
 
+55)	Organisations Involved – Microsoft, Google, IBM, Coursera, Aston University, Catholic University of Cameroon, Larenstein University, Chartered Management Institute.
+56)	Space X project on Data Science – 
+57)	Building an interactive dashboard with Ploty Dash
+58)	Machine learning predictive Lab
+59)	Built a computer vision app with Azure Cognitive Services-       https://www.coursera.org/account/accomplishments/verify/ORMTGDRPPF02
+60)	Interactive Visual Analytics and dashboard
+61)	Collaborated with G Suite Apps
+62)	Predictive Analysis
+63)	Created a command line interface with Golang from Infosys
+64)	Vehicle Tracking System
+65)	Build a computer vision app with Azure Cognitive Services
+66)	Data collection and data wrangling methodology for the IBM Capstone project
+67)	IBM Capstone projects on computer science, artificial intelligence, machine learning, and data science
+68)	The effects of recruitment and selection process on organisational performance: A systematic literature review and meta-analysis
 
 
 APPENDIX B
