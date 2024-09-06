@@ -264,3 +264,71 @@ Project Area – Computer Science, Artificial Intelligence, Machine Learning, Da
 Project Scope – Over 200 impactful and significant projects carried out between 2015 and 2024
 Project Objectives, Impact, Significance, Contributions – Indicate link to personal webpage
 Project Grade – 93 on 100 Average Score
+
+
+
+APPENDIX B
+Important Linkis to Projects Accomplishments
+Build a Social Media Presence for your Business Using Canva
+https://www.coursera.org/account/accomplishments/verify/K2S0R724U99F
+
+Data Analysis Using Microsoft Excel
+https://www.coursera.org/account/accomplishments/verify/BD73HUYZOQ91
+
+Build a Computer Vision App with Azure Cognitive Services
+https://www.coursera.org/account/accomplishments/verify/ORMTGDRPPF02
+
+Create Charts and Dashboards Using Microsoft Excel
+https://www.coursera.org/account/accomplishments/verify/N2WJVGGOA21H
+
+Collaborating with G-Suite Apps
+https://www.coursera.org/account/accomplishments/verify/SYIN1D8K1JB2
+Creating a Budget with Microsoft Excel
+https://www.coursera.org/account/accomplishments/verify/HK6OB2JKL480
+
+Build a social media presence for your business using Canva
+https://www.coursera.org/account/accomplishments/verify/HK6OB2JKL480
+
+Programme Procurement Planning with Clickup
+https://www.coursera.org/account/accomplishments/verify/FEKYMTZXLBOD
+Creating a Visual Task Guide with Microsoft Powerpoint
+https://www.coursera.org/account/accomplishments/verify/DYDAY1SGBI1T
+
+Investment Risk Management
+https://www.coursera.org/account/accomplishments/verify/1ECXO1YS8BCJ
+
+Business Analysis and Process Management
+https://www.coursera.org/account/accomplishments/verify/UXXYTHPTLAX4
+
+Automise monthly report creation with power automate
+https://www.coursera.org/account/accomplishments/verify/ZW6JWHJNWMAX
+
+Introduction to Data Analysis
+https://www.coursera.org/account/accomplishments/verify/UEQBETF8PLXG
+
+Excel Basics for Data Analysis
+https://www.coursera.org/account/accomplishments/verify/J268F68NRV34
+
+Excel Essentials for Data Analytics
+https://www.credly.com/badges/bd5ee7d1-a4a9-40fb-bc36-866ea8ff3351/print
+Applied Data Science Capstone
+https://www.credly.com/badges/5acc8944-8208-484b-b936-3be1551f4ac8/print
+IBM Data Science
+https://www.coursera.org/account/accomplishments/professional-cert/JC59364ZUVG6
+Creating Python Project with UST
+https://www.coursera.org/account/accomplishments/verify/VHPUNZ53LQJS
+Applied Data Science Capstone
+https://www.coursera.org/account/accomplishments/verify/5QWJNZ7VK5DA
+https://www.coursera.org/user/6d4561c3446419ffca97c8e20e35c350
+https://www.coursera.org/user/534d202014b3b52cf751e49a96e48b7a
+https://www.coursera.org/user/1151c769614b9ef3d6e16d44f1945a2f
+https://www.coursera.org/user/534d202014b3b52cf751e49a96e48b7a
+https://www.coursera.org/user/1151c769614b9ef3d6e16d44f1945a2f
+
+
+
+
+
+
+
+
