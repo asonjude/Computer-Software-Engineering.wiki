@@ -43,6 +43,12 @@ PROJECTED ACHIEVEMENTS AND ACCOMPLISHMENTS
 •	User Engagement: Anticipate at least 5,000 downloads of the app within the first six months post-launch, with a user satisfaction rate of over 90% based on feedback surveys.
 •	Partnerships Established: Secure partnerships with at least five healthcare institutions for trials and future collaborations.
 This project represents a significant advancement in breast health monitoring through innovative technology. By merging AI and wearable devices, we aim to empower women in their health journeys, facilitate early detection of breast cancer, and ultimately contribute to improved health outcomes. The successful implementation of this project aligns with the goals of the UK Global Talent Visa, showcasing my commitment to driving technological innovation and making a positive impact on public health in the UK.
+![image](https://github.com/user-attachments/assets/3fea37bc-57b7-4ac0-8a3c-643490cb1a7f)
+![image](https://github.com/user-attachments/assets/cf5ae211-be29-4dda-b86e-03ace6dfb046)
+![image](https://github.com/user-attachments/assets/aabc1aa2-5208-483e-b2d9-2f5ce5471183)
+![image](https://github.com/user-attachments/assets/005fcbcd-8de1-42df-8d00-4e200ba659dd)
+
+
      
   
 
@@ -54,41 +60,3 @@ This project was a simulated exercise that used Pytorch to detect early signs of
 https://courses.cognitiveclass.ai/certificates/61331a58b80848fe9051292c045db0e7
  
 
-PROJECT IMPACT AND ACHIEVEMENTS
-1.	Stroke Prediction Model (R): This project aimed to predict the likelihood of a stroke based on various health parameters. The model's accuracy and predictive power were instrumental in assisting healthcare professionals in early detection and prevention strategies, potentially saving lives.
-2.	Power Vision App (Azure Cognitive Services): This app leveraged Azure's powerful cognitive services to provide insights and analytics. It improved decision-making processes and operational efficiency for businesses.
-3.	Python Program (UST): This project demonstrated proficiency in Python, a versatile programming language. It contributed to various applications, from data analysis to web development, enhancing productivity and efficiency.
-4.	Space X Falcon 9 Landing Prediction (Data Science): This project predicted the successful landing of Space X's Falcon 9 first stage. It contributed to the success rate of Space X's missions, reducing costs and increasing the frequency of space exploration missions.
-5.	Vehicle Tracking System Technology: This project improved fleet management and security by providing real-time tracking of vehicles. It increased operational efficiency and reduced costs associated with vehicle management.
-6.	Chat GPT (Prompt Engineering): This project involved the development of a chatbot using GPT, demonstrating the ability to leverage cutting-edge AI technology. It improved customer service and engagement for businesses.
-7.	Breast Cancer Detection Wear (AI App): This innovative project aimed to detect breast cancer early using an AI-powered wearable. It has the potential to revolutionize cancer detection and save countless lives.
-8.	Website Development (Wix, Wordpress): These projects showcased web development skills, contributing to the online presence and digital marketing efforts of various businesses.
-9.	Payment Default Prediction (SVM, Python): This project aimed to predict payment defaults, assisting financial institutions in risk assessment and decision-making.
-10.	Voice Assistant (Open AI, IBM Watson): This project involved the development of a voice assistant, demonstrating the ability to leverage AI for natural language processing. It improved user experience and accessibility.
-11.	Stock Price Prediction (LSTM, Pytorch): This project predicted stock prices, assisting investors and financial institutions in decision-making.
-12.	Vector Database (Open-source): This project involved the creation of a vector database, demonstrating the ability to handle and manage large datasets.
-13.	Parkinson Detection (Voice Data): This project aimed to detect Parkinson's disease from voice data, showcasing the ability to leverage AI in healthcare.
-14.	Cancer Image Detection (Pytorch): This project aimed to detect cancer from medical images, potentially revolutionizing cancer diagnosis and treatment.
-15.	Diamond Price Prediction (AI Webapp): This project predicted diamond prices, assisting businesses and customers in the diamond industry.
-16.	Image Retrieval System (NMF): This project involved the development of an image retrieval system, demonstrating the ability to leverage machine learning for image processing.
-17.	Anime Character Creation (DCGANs, Pytorch): This project involved the creation of anime characters using deep learning, showcasing creativity and technical skills.
-18.	Text Sentiment Analysis (Caikit, Hugging Face): This project analyzed text sentiment, assisting businesses in understanding customer feedback and improving their services.
-19.	Image Segmentation (Mean Shift Clustering): This project involved image segmentation, demonstrating the ability to leverage machine learning for image processing.
-20.	Machine Learning (Pytorch): This project showcased proficiency in machine learning, a powerful tool for data analysis and prediction.
-21.	Image Processing (Python Library): This project involved image processing, demonstrating the ability to leverage Python for complex tasks.
-PROJECTS AND IMPACT METRICS
-1.	Healthcare Impact:
-o	Ultrasound-like breast wear: Estimated to potentially detect 90% of lumps, improving early cancer detection rates.
-o	Parkinson Detection from voice data: Aimed to increase diagnosis accuracy by 30% compared to traditional methods.
-2.	Financial Predictions:
-o	Predicting payment defaults using SVM: Projected to reduce default rates by 15% through improved risk assessment.
-o	Stock price prediction with LSTM: Achieved an accuracy of 85% in predicting stock trends, aiding investment decisions.
-3.	User Engagement:
-o	Voice assistant with OpenAI and IBM Watson: Expected to enhance user interaction by 40%, leading to increased customer satisfaction.
-o	Chatbot website with open-source LLMs: Anticipated to handle 70% of customer inquiries autonomously, reducing operational costs.
-4.	Technical Performance:
-o	Image retrieval system with NMF: Improved retrieval speed by 50%, enhancing user experience in image databases.
-o	Cancer image detection with PyTorch: Achieved a sensitivity of 92% in identifying cancerous images, significantly aiding diagnostic processes.
-5.	Educational Impact:
-o	Applied data science capstone project: Contributed to a 25% increase in student engagement in data science courses at partner universities.
-o	Creating websites using Wix and WordPress: Enabled over 100 small businesses to establish an online presence, increasing their customer reach by an average of 30%. 
