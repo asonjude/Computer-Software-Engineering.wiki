@@ -1,6 +1,18 @@
 
+![image](https://github.com/user-attachments/assets/19e69f99-ea70-4900-ac3e-e169bcc43dff)
+![image](https://github.com/user-attachments/assets/006141b0-018b-4392-8093-8203a22476aa)
+![image](https://github.com/user-attachments/assets/c227c0cb-8613-410a-a393-ee8d0b4332a7)
+![image](https://github.com/user-attachments/assets/0ff40736-ae5c-44d0-bec0-2e588f4598f0)
+
 
 IMPACT OF PROJECTS ON THE BRITISH ECONOMY
+![image](https://github.com/user-attachments/assets/285d004b-8239-4ca1-a798-376762b53321)
+![image](https://github.com/user-attachments/assets/47a35f75-22a7-4500-b7e0-93c0c659cdf2)
+![image](https://github.com/user-attachments/assets/d3cc577f-614a-4453-bc26-b4a5ba782404)
+![image](https://github.com/user-attachments/assets/df5800eb-0536-498a-8c1b-fa8c1c8481d1)
+![image](https://github.com/user-attachments/assets/f571afc7-e179-41f0-a3a4-960eb25e8631)
+![image](https://github.com/user-attachments/assets/12ab509b-896d-42e0-bad7-79351e3e2732)
+![image](https://github.com/user-attachments/assets/5043e2fd-7432-40de-a27f-ccbf5559b801)
 
 I accomplished the following projects aimed at reducing organisational costs, ensuring efficiency and effectiveness in the use of organisational resources thus leading to more robust operational management. The projects were a simulation process to develop real life changing projects. It was part of a Data Science Capstone Project and an Artificial Intelligence Course. These projects will boost the digital landscape the UK thus increasing digital literacy, resulting to an increase in business performance through an effective and efficient system. 
 
@@ -16,12 +28,20 @@ PROJECT 3: AUGMENTED REALITY PLATFORM FOR REMOTE LEARNING AND TRAINING
 PROJECT 4: CREATING VOICE ASSISTANT WITH OPEN AI GPT AND IBM WATSON
  I used the following python codes to create Voice Assistant with Open AI GPT and IBM Watson
    
+![image](https://github.com/user-attachments/assets/020f7f0a-c041-4e66-b66b-11d92f27f941)
+![image](https://github.com/user-attachments/assets/a9d87722-455d-478b-a982-3d955beab781)
+![image](https://github.com/user-attachments/assets/8078ad62-3e3a-4e80-be70-cfa2505c4b1f)
+![image](https://github.com/user-attachments/assets/d3b87b70-b06c-4f99-97d3-7c6a4b4ca5b1)
+
 
    
 
 PROJECT 5: DIGITAL HEALTH MONITORING SYSTEM USING IOT AND AI
      
 
+![image](https://github.com/user-attachments/assets/36bd1429-9adc-4342-9a11-4b79235d0bb1)
+![image](https://github.com/user-attachments/assets/1a4fbeb3-060b-44c0-a42c-b482c742fe03)
+![image](https://github.com/user-attachments/assets/2c3d2431-e8d8-4147-a4b5-aa1fb6d22cc4)
 
 o	Cyber Security Solution for Small and Medium Enterprises (SME)
  
@@ -51,6 +71,14 @@ https://courses.cognitiveclass.ai/certificates/84ff4c73a9494362806f1697e27e10db
 https://courses.cognitiveclass.ai/certificates/43742a6b9d5648b096cea8c65472fb76
 Project Verification: https://courses.cognitiveclass.ai/certificates/388c8a4f13d944c6b1490fb7fe6eebd6
  
+![image](https://github.com/user-attachments/assets/6deffb9a-d26e-41d8-82aa-ff88cab87490)
+![image](https://github.com/user-attachments/assets/1c4311be-81cc-4849-a9cc-cb8a9c93f079)
+![image](https://github.com/user-attachments/assets/efd3aa95-cfeb-461d-a4b3-f35e5601685a)
+![image](https://github.com/user-attachments/assets/7b332d33-1c6a-4d80-bd79-27ef45082e50)
+![image](https://github.com/user-attachments/assets/4351d6fa-3845-41c9-8bb3-9b8ad1d573f0)
+![image](https://github.com/user-attachments/assets/26ba67ef-94d5-409e-b957-b8bff1b2a5c2)
+![image](https://github.com/user-attachments/assets/6efb20e5-bf5b-43a6-ba7c-fba12da11834)
+
 
 As I apply for the Global Talent Visa Endorsement, I want to highlight the significant economic impacts of my projects on the British economy, focusing on metrics related to job creation, cost reduction, efficiency, effectiveness, service quality, and overall business performance.
 1. Stroke Prediction Model (R)
